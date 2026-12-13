@@ -10,6 +10,12 @@ The supplied configuration imposes a 50% solar capacity share on the generator i
 
 This notebook covers the capacity expansion stage only. It does not implement virtual inertia allocation, droop allocation, or time-domain frequency stability validation.
 
+## Framework
+
+![Capacity expansion planning and frequency stability evaluation framework](expansion_framework.png)
+
+The figure shows the broader study framework: target-year load, solar generation, and penetration constraints inform generation and transmission expansion planning. The resulting capacities support virtual inertia and droop evaluation, followed by dynamic simulation for peak-load validation. The supplied notebook implements the capacity expansion planning stage.
+
 ## Required Files
 
 Place the following files in the working directory from which Jupyter is launched:
@@ -17,6 +23,7 @@ Place the following files in the working directory from which Jupyter is launche
 | File | Description |
 | --- | --- |
 | `Capacity39_final.ipynb` | Capacity expansion model, optimization, plots, and result exports. |
+| `expansion_framework.png` | Framework figure; keep beside this README for image rendering. |
 | `case39.mat` | MATPOWER case containing the structure `ans`, as expected by the notebook. |
 | `hourly_solar_gen.xlsx` | Solar input workbook with sheets `hourly_solar_gen` and `Solar_limits`. |
 | `system_hourly_load_fixed.csv` | Hourly load scaling profile containing the column `load_timeseries`. |
